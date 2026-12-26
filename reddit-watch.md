@@ -1,4 +1,4 @@
-# Reddit Watch - Updated 2026-12-25 11:58 UTC
+# Reddit Watch - Updated 2026-12-26 11:29 UTC
 
 Automated RSS pull. One section per subreddit, newest first, max 25 items per sub. Self-post bodies included under each entry (truncated to 500 chars). Filter for Wave / Canadian freelance / invoicing / GST signal on read.
 
